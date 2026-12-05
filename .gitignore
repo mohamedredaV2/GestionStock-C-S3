@@ -1,0 +1,10 @@
+# Fichiers compiles et temporaires Code::Blocks / GCC
+bin/
+obj/
+*.o
+*.exe
+*.out
+*.depend
+*.layout
+*.gch
+gestion_stock
