@@ -8,3 +8,5 @@ obj/
 *.layout
 *.gch
 gestion_stock
+produits.txt
+ventes.txt
